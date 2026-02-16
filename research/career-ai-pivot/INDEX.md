@@ -7,25 +7,25 @@
 ---
 
 ### 2026-02-16 项目初始化，建立目录结构
-commit: uncommitted
-- ptr: `file:research/career-ai-pivot/INDEX.md`
+commit: 8d106d8
+- ptr: `git:8d106d8:research/career-ai-pivot/INDEX.md`
 
 ### 2026-02-16 方法论调研完成，确定6维度分析框架
-commit: uncommitted
-- ptr: `file:research/career-ai-pivot/methodology/framework-research.md`
-- ptr: `file:research/career-ai-pivot/methodology/analysis-dimensions.md`
+commit: 8d106d8
+- ptr: `git:8d106d8:research/career-ai-pivot/methodology/framework-research.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/methodology/analysis-dimensions.md`
 
 ### 2026-02-16 6维度数据采集完成（D1-D6），含51个来源URL
-commit: uncommitted
-- ptr: `file:research/career-ai-pivot/data/d1-ai-industry-trends.md`
-- ptr: `file:research/career-ai-pivot/data/d2-personal-competency.md`
-- ptr: `file:research/career-ai-pivot/data/d3-transition-cases.md`
-- ptr: `file:research/career-ai-pivot/data/d4-management-vs-freelance.md`
-- ptr: `file:research/career-ai-pivot/data/d5-industry-opportunities.md`
-- ptr: `file:research/career-ai-pivot/data/d6-skill-investment.md`
+commit: 8d106d8
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d1-ai-industry-trends.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d2-personal-competency.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d3-transition-cases.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d4-management-vs-freelance.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d5-industry-opportunities.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/data/d6-skill-investment.md`
 
 ### 2026-02-16 审计完成（3 ERROR已修复），分析报告生成（第二版）
-commit: uncommitted
-- ptr: `file:research/career-ai-pivot/analysis/career-pivot-report.md`
-- ptr: `file:research/career-ai-pivot/analysis/audit-report.md`
-- ptr: `file:research/career-ai-pivot/research-log.md`
+commit: 8d106d8
+- ptr: `git:8d106d8:research/career-ai-pivot/analysis/career-pivot-report.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/analysis/audit-report.md`
+- ptr: `git:8d106d8:research/career-ai-pivot/research-log.md`
