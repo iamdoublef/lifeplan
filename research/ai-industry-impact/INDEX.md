@@ -17,10 +17,21 @@
 ### 2026-02-16 阶段1完成：方法论调研（13框架、MIT任务框架为骨架、A-F 6维度体系）
 - ptr: `research/ai-industry-impact/methodology/framework-research.md`
 
-### 2026-02-16 阶段2进行中：3/6行业数据采集完成（软件/制造/金融），网络受限暂停
+### 2026-02-16 阶段2完成（部分）：3/6行业数据采集完成（软件/制造/金融）
 - ptr: `research/ai-industry-impact/data/d1-software-internet.md`
 - ptr: `research/ai-industry-impact/data/d2-manufacturing.md`
 - ptr: `research/ai-industry-impact/data/d3-finance.md`
-- 待采集：电商/零售、医疗/健康、教育/培训
-- 待做：阶段3（横向对比分析）、阶段4（审计）
-- 注意：数据基于训练数据+有限网络搜索，URL需审计验证
+- 未采集：电商/零售、医疗/健康、教育/培训
+
+### 2026-02-17 阶段4完成：3份数据审计（均C级），用户决定不修复
+- ptr: `research/ai-industry-impact/analysis/audit-d1.md`
+- ptr: `research/ai-industry-impact/analysis/audit-d2.md`
+- ptr: `research/ai-industry-impact/analysis/audit-d3.md`
+- 共性问题：URL失效(IDC/Deloitte)、首页URL多、部分结论缺来源
+- 数据量级合理，⚠️标注到位，作为职业决策参考素材可用
+- 用户决定：不修复ERROR、不补采剩余行业
+
+### 2026-02-17 阶段3完成：3行业横向对比分析
+- ptr: `research/ai-industry-impact/analysis/cross-industry-comparison.md`
+- 内容：六维度对比矩阵、程序员适配度评分（软件4.13 > 金融3.88 > 制造3.68）、5条关键发现、进入难度vs长期价值矩阵
+- 关键发现：年龄友好度是最大分化点（制造>金融>软件）；制造业大湾区区位优势最强；薪资与稳定性呈反向关系
