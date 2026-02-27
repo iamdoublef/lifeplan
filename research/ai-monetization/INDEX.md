@@ -14,28 +14,27 @@ commit: ebf06a3
 - ptr: `git:ebf06a3:research/ai-monetization/data/websearch-raw-2026-02-26.md`
 
 ### 2026-02-26 阶段0.5+1完成：需求画像（在职全栈，不排斥任何方向）+ 6维度加权评分方法论
-commit: uncommitted
-- ptr: `file:research/ai-monetization/data/d0-research-brief.md`
-- ptr: `file:research/ai-monetization/methodology/framework-research.md`
-- ptr: `file:research/ai-monetization/methodology/analysis-dimensions.md`
+commit: 7a241ea
+- ptr: `git:7a241ea:research/ai-monetization/data/d0-research-brief.md`
+- ptr: `git:7a241ea:research/ai-monetization/methodology/framework-research.md`
+- ptr: `git:7a241ea:research/ai-monetization/methodology/analysis-dimensions.md`
 
 ### 2026-02-26 阶段2完成：11类别评分矩阵 + 中国市场渠道/案例补采
-commit: uncommitted
-- ptr: `file:research/ai-monetization/data/d1-scoring-matrix.md`
-- ptr: `file:research/ai-monetization/data/d2-china-market.md`
+commit: 7a241ea
+- ptr: `git:7a241ea:research/ai-monetization/data/d1-scoring-matrix.md`
+- ptr: `git:7a241ea:research/ai-monetization/data/d2-china-market.md`
 
 ### 2026-02-26 阶段3完成：横向对比分析报告，Top3推荐（Prompt包/数据库80分、自动化服务76分、SEO工具76分）
-commit: uncommitted
-- ptr: `file:research/ai-monetization/analysis/monetization-analysis-report.md`
+commit: 7a241ea
+- ptr: `git:7a241ea:research/ai-monetization/analysis/monetization-analysis-report.md`
 
 ### 2026-02-27 阶段4完成：审计B级，3 ERROR + 9 WARNING，评分计算全部正确
-commit: uncommitted
-- ptr: `file:research/ai-monetization/analysis/audit-report.md`
+commit: 7a241ea
+- ptr: `git:7a241ea:research/ai-monetization/analysis/audit-report.md`
 
-### 2026-02-27 阶段5完成：归档 + 3个ERROR修复（HN汇总帖注明、B站URL内容修正、X推文引用修正）
-commit: uncommitted
-- ptr: `file:research/ai-monetization/research-log.md`
-- ptr: `file:research/ai-monetization/reports/2026-02-26.md`
-- ptr: `file:research/ai-monetization/data/d2-china-market.md`
+### 2026-02-27 阶段5完成：归档 + 3个ERROR修复 + 每日采集pipeline
+commit: 7a241ea
+- ptr: `git:7a241ea:research/ai-monetization/research-log.md`
+- ptr: `git:7a241ea:research/ai-monetization/ops/daily-collection-pipeline.md`
 
 <!-- 阶段节点按时间倒序追加在此处 -->
