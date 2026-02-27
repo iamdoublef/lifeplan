@@ -37,4 +37,8 @@ commit: 7a241ea
 - ptr: `git:7a241ea:research/ai-monetization/research-log.md`
 - ptr: `git:7a241ea:research/ai-monetization/ops/daily-collection-pipeline.md`
 
+### 2026-02-27 首次每日采集：17案例(EN12/CN5)，11个通过准入，0个Tier1，11个Tier2
+commit: d23d671
+- ptr: `git:d23d671:research/ai-monetization/data/daily/2026-02-27.md`
+
 <!-- 阶段节点按时间倒序追加在此处 -->
