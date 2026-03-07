@@ -7,6 +7,13 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-08 D6父亲情绪管理工具箱+D7家庭系统评估问卷创建完成
+commit: 082da4d
+- ptr: `git:082da4d:research/child-education/data/d6-father-emotion-toolkit.md`
+- ptr: `git:082da4d:research/child-education/data/d7-family-assessment.md`
+- D6：愤怒升级阶梯（4阶段识别）、7个实操工具（物理离开、生理急刹、认知中断、每日自检、触发器预案、自我同情、失控后修复流程）、长期自我探索指引、进度追踪表
+- D7：8维度40题家庭自评问卷（亲密感、冲突、HSC互动、温暖度、结构感、家庭沟通、适应性、养育压力）、评分解读、维度改善对照表、夫妻差异分析、纵向追踪指南
+
 ### 2026-03-08 D5专业评估决策指南+Aron HSC正式量表（23项）创建完成
 commit: d062dca
 - ptr: `git:d062dca:research/child-education/data/d5-professional-assessment-guide.md`
