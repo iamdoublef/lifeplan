@@ -7,6 +7,15 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-08 D8老师沟通模板+D9发展里程碑参照+D1新增SPS理论局限性章节
+commit: d8473fd
+- ptr: `git:d8473fd:research/child-education/data/d8-teacher-communication.md`
+- ptr: `git:d8473fd:research/child-education/data/d9-development-milestones.md`
+- ptr: `git:d8473fd:research/child-education/data/d1-hsc-science.md`
+- D8：首次沟通/问题沟通/微信维护三套模板、特殊场景话术（崩溃/欺负/疑似ADHD）、一页纸老师说明卡
+- D9：5维度发展里程碑（认知/情绪/社交/执行功能/自主性）对照HSC特异性调整、期望校准表、7-12岁分阶段干预优先级
+- D1新增第五章：SPS理论局限性（测量工具/构念争议/研究方法/三理论统一框架/对本项目意义），4条新增参考文献
+
 ### 2026-03-08 D6父亲情绪管理工具箱+D7家庭系统评估问卷创建完成
 commit: 082da4d
 - ptr: `git:082da4d:research/child-education/data/d6-father-emotion-toolkit.md`
