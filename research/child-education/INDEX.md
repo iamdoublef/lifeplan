@@ -1,0 +1,75 @@
+# research/child-education INDEX
+
+项目：敏感型儿童教育方法研究
+对象�?岁男孩，小学一年级，高敏感特质，主动性偏�?
+
+---
+
+<!-- 阶段节点记录区（最新在上） -->
+
+### 2026-03-08 个性化实操报告生成完成（基于已填写画像�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/analysis/final-report.md`
+- ptr: `git:319094c:research/child-education/data/d0-child-profile.md`
+
+### 2026-03-08 审计报告+第一周行动计划完�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/analysis/audit-report.md`
+- ptr: `git:319094c:research/child-education/analysis/week1-action-plan.md`
+- 审计结果：PASS�? ERROR, 4 WARN）。需求覆盖率100%，数据一致�?来源/逻辑均通过
+- 行动计划�?天逐日方案（停止提高音量→引入预告制→Special Time→流程表制作�?
+
+### 2026-03-08 D1-HSC科学基础 + D2-教育策略 重写完成
+commit: 319094c
+- ptr: `git:319094c:research/child-education/data/d1-hsc-science.md`
+- ptr: `git:319094c:research/child-education/data/d2-education-strategies.md`
+- D1：HSC定义与DOES模型、神经科学基础（杏仁核/镜像神经�?前额叶）、HSC vs ADHD vs ASD区分表、Thomas & Chess九维度视角分析、HSC优势（含差异易感�?兰花-蒲公英模型）、四大常见误解澄�?
+- D2：五大沟通技术（含Gottman五步法完整实例）、SDT三需求培养策略、四项日常习惯建立工具、四项学业辅导方法、三项学校适应策略；每项均包含理论基础+操作步骤+实例场景
+
+### 2026-03-08 综合分析报告（家长手册）+ D2个性化可执行策略方案完�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/analysis/comprehensive-report.md`
+- ptr: `git:319094c:research/child-education/data/d2-action-plan.md`
+- D2：三阶段渐进方案（止损→建设→巩固），含晨间/作业/情绪崩溃操作流程、每日记录表、阶段评估指�?
+- 综合报告�?章完整家长手册，整合D0-D4全部成果，含替代话术速查卡、核心原则速查、推荐阅读、文档索�?
+
+### 2026-03-08 D1孩子画像分析完成：情�?认知驱动型HSC，非感官驱动�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/data/d1-child-profile-analysis.md`
+- ptr: `git:319094c:research/child-education/data/d0-child-profile.md`
+- 核心发现：困难场�?/6全选→系统性启动困难；情绪5/6→HSC确认；感�?/6→感官敏感偏低是保护因素
+- DOES画像：D强、O中（情绪高感官低）、E强、S�?
+- 家长6/7策略已用尽，�?陪做"方向正确但需升级为脚手架模式
+- 优先级：P0停止威胁催促→P1情绪崩溃应对+作业优化→P2晨间结构+社交建设→P3内驱力重�?
+
+### 2026-03-08 D3场景应对手册+D4避坑清单与长期视角完�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/data/d3-scenario-playbook.md`
+- ptr: `git:319094c:research/child-education/data/d4-pitfalls-and-longterm.md`
+- D3�?个高频场景（起床拖拉、作业磨蹭、情绪崩溃、拒绝新事物、同学冲突退缩、公共场合过载），每个含HSC视角解读+错误做法+推荐做法+对话示范+长期方案
+- D4 Part A�?0项避坑清单（按严重程度排序：比较法→强制社交），每项含HSC特异性分�?替代做法
+- D4 Part B：长期视角（差异易感性模型、HSC成人优势、父亲角色、发展展望）
+
+### 2026-03-08 阶段3完成：综合分析报告（问题诊断+三层策略+操作工具+评估指标+速查卡）
+commit: 319094c
+- ptr: `git:319094c:research/child-education/analysis/hsc-education-report.md`
+- 核心内容：恶性循环诊断、三层架构实施方案�?个操作工具�?阶段效果评估指标、一张纸速查�?
+
+### 2026-03-08 阶段2完成：数据采集（3维度：场景策�?避坑清单+长期视角�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/data/_inbox/d1-scenario-strategies-v1.md` �?已归档，内容�?d3-scenario-playbook.md 取代
+- ptr: `git:319094c:research/child-education/data/d2-pitfall-checklist.md`
+- ptr: `git:319094c:research/child-education/data/d3-long-term-perspective.md`
+- D1�?大场景策略（日常启动、情绪崩溃、学校适应、学业辅导、早晨出门）
+- D2�?3个避坑项（催促循环、比较激励、情绪否定、贴标签、威胁管教等�?
+- D3：HSC优势清单 + 发展时间�?+ 父亲认知框架 + 行动清单
+
+### 2026-03-08 阶段1完成：方法论调研�?框架，三层架构组合策略）
+commit: 319094c
+- ptr: `git:319094c:research/child-education/methodology/framework-research.md`
+- 框架：Aron HSP/HSC、Thomas & Chess 气质模型、Gottman 情绪辅导、正面管教、SDT 自我决定理论、Vygotsky ZPD
+- 推荐策略：认知底座（理解特质）→ 互动模式（改变沟通）�?操作工具（具体执行）
+
+### 2026-03-08 项目初始化，研究简报建�?
+commit: 319094c
+- ptr: `git:319094c:research/child-education/data/d0-research-brief.md`
