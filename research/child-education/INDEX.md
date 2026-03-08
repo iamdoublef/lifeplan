@@ -7,6 +7,18 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-08 全家系统介入方案：D10协议+D11妈妈指南+D12奶奶卡+week1全家版重写
+commit: uncommitted
+- ptr: `file:research/child-education/data/d10-family-system-protocol.md`
+- ptr: `file:research/child-education/data/d11-mom-guide.md`
+- ptr: `file:research/child-education/data/d12-grandma-card.md`
+- ptr: `file:research/child-education/analysis/week1-action-plan.md`
+- 背景：新采集家庭信息——妈妈(40岁上班族)、奶奶(60岁全天带弟弟)、弟弟(1岁)同住；3个大人催促>30次/天；父亲仅20:00-22:00在场(2h/天)
+- D10：全家系统评估+催促密度分析+3条底线规则+各角色行动清单+弟弟影响应对+睡前流程优化+全家沟通话术+4周落地时间表
+- D11：妈妈版简化指南（5件事+4个高频场景速查），覆盖放学后-20:00作业/吃饭核心冲突时段
+- D12：奶奶极简说明卡（3件事做到+4件事不说），可打印贴冰箱
+- week1重写：从"父亲个人计划"升级为"全家分工计划"，含准备周+每日三角色分工+全家复盘表
+
 ### 2026-03-08 week1行动计划简化：遵循"一次只改一件事"原则
 commit: 3533728
 - ptr: `git:3533728:research/child-education/analysis/week1-action-plan.md`
