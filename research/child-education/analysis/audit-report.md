@@ -173,6 +173,40 @@ hsc-education-report.md 中的三层架构：
 | 逻辑一致性 | ✅ 策略-理论逻辑链完整 |
 | 画像-策略匹配 | ✅ 6/7维度完美匹配（1处WARN：噪声策略优先级） |
 | ERROR数量 | 0 |
+
+---
+
+## 七、审计更新记录
+
+### 2026-03-08 第4轮审计补充
+
+> 原审计仅覆盖 d0-d4 时代。以下为后续阶段的审计追加。
+
+**新增文件覆盖检查**：
+
+| 文件 | 审计状态 |
+|------|---------|
+| d5-professional-assessment-guide.md | ✅ 红黄绿三线+ADHD-PI鉴别+Aron量表 |
+| d6-father-emotion-toolkit.md | ✅ 愤怒阶梯+7工具+修复仪式 |
+| d7-family-assessment.md | ✅ 8维度40题+纵向追踪 |
+| d8-teacher-communication.md | ✅ 3套模板+说明卡 |
+| d9-development-milestones.md | ✅ 5维度7-12岁参照+HSC调整 |
+| d0-family-survey.md | ✅ 全家系统原始数据 |
+| d10-family-system-protocol.md | ✅ 全家协议+时间表+角色分工 |
+| d11-mom-guide.md | ✅ 妈妈简化版+4场景速查 |
+| d12-grandma-card.md | ✅ 极简3件事（可打印） |
+| README-reading-guide.md | ✅ 4层阅读路径 |
+
+**需求覆盖率升级**：7/7 原始需求 + 4项超额（专业评估/父亲情绪/家庭评估/全家系统）= 完整
+
+**W3/W4 已解决**：d2-pitfall-checklist 和 d3-long-term-perspective 已归档至 _inbox，命名混淆和内容重叠问题消除。
+
+**新增 WARN**：
+| # | 描述 | 处理 |
+|---|------|------|
+| W5 | audit-report.md 本身属于初始阶段产物 | 本追加段作为补充，不重写全文 |
+
+**临床审计（第4轮）发现 10 项改进**：见 INDEX.md 最新阶段节点。已全部修复并纳入文件。
 | WARN数量 | 4 |
 
 **总体判定：PASS — 项目数据质量良好，可进入执行阶段。**

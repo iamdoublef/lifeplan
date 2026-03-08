@@ -102,3 +102,43 @@
 | 分析 | analysis/audit-report.md | 审计报告 |
 | 分析 | analysis/week1-action-plan.md | 第一周行动方案 |
 | 归档 | data/_inbox/d1-scenario-strategies-v1.md | v1 场景策略（已被 d3 取代）|
+| 归档 | data/_inbox/d2-pitfall-checklist-v1.md | v1 避坑清单（已被 d4 覆盖）|
+| 归档 | data/_inbox/d3-long-term-perspective-v1.md | v1 长期视角（已被 d4 覆盖）|
+| 数据 | data/d0-family-survey.md | 家庭系统调研原始数据 |
+| 数据 | data/d5-professional-assessment-guide.md | 专业评估决策指南+Aron量表 |
+| 数据 | data/d6-father-emotion-toolkit.md | 父亲情绪管理工具箱 |
+| 数据 | data/d7-family-assessment.md | 家庭系统评估问卷（40题）|
+| 数据 | data/d8-teacher-communication.md | 老师沟通模板（3套）|
+| 数据 | data/d9-development-milestones.md | HSC发展里程碑参照表 |
+| 数据 | data/d10-family-system-protocol.md | 全家统一行动协议 |
+| 数据 | data/d11-mom-guide.md | 妈妈版简化指南 |
+| 数据 | data/d12-grandma-card.md | 奶奶极简说明卡（可打印）|
+| 分析 | README-reading-guide.md | 爸爸分层阅读指南 |
+
+---
+
+## 2026-03-08 后续阶段记录
+
+### 专家审查第1轮
+- 审查发现 7 个改进项，补充 D5-D9 和 D1 SPS 理论局限性章节
+- 重写 week1-action-plan 为渐进 4 周模型
+
+### 专家审查第2轮 + 家庭系统发现
+- 发现缺失家庭系统视角（12项 gap）
+- 采集全家数据：妈妈(40岁)、奶奶(60岁)、弟弟(1岁)同住，3大人催促>30次/天
+- 创建 D10(全家协议)、D11(妈妈指南)、D12(奶奶卡)、week1 全家版重写
+- 两轮时间表修正（7:10起床、托管老师温和、周末课外班时间）
+
+### 专家审查第3轮（10项修复）
+- 修复信息架构（报告未引用D10/D11/D12）、D10时间/编号/托管状态、D11弟弟场景、英语移托管风险评估
+- 归档 d2-pitfall-checklist 和 d3-long-term-perspective 至 _inbox
+- 创建 README-reading-guide.md 爸爸阅读指南
+
+### 最终合规检查 + 第4轮临床审计（14项修复）
+- 合规：4 WARN（时间残留、research-log过时、audit过时、通用报告时间参考）
+- 临床审计10项：安全追踪(摔东西)、分离焦虑评估、奶奶预期降低、妈妈陪伴增加、英语暂停建议、修复仪式、维护计划、外向型HSC特异场景、夫妻认知一致性、微小成功信号
+
+### 经验与教训（补充）
+- **PowerShell 编码陷阱**：用 PowerShell 批量替换中文文件内容会导致 UTF-8 编码损坏（出现 U+FFFD），必须用 Python 脚本处理
+- **家庭系统视角不可缺**：早期只聚焦父子互动，遗漏了 3 大人催促叠加效应。家庭系统诊断应在研究启动时就纳入
+- **迭代 > 一步到位**：4 轮审查逐步深化，每轮都发现上一轮不可能发现的问题（如"小伙伴走了就崩溃"只有在采集实际数据后才暴露）
