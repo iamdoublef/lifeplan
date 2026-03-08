@@ -3,6 +3,7 @@
 > 适用对象：7岁高敏感特质（Highly Sensitive Child, HSC）男孩的家长
 > 核心原则：HSC的神经系统处理信息更深、感受更强烈，他们不是"故意的"，而是"真的感觉到了更多"
 > 参考来源：Aron (1996, 2002), Boyce (2019), Gottman (1997), Siegel & Bryson (2011)
+> ⚠️ 本文聚焦**单人对孩子**的场景应对。家庭多人在场时的角色分工与协调，见 → `d10-family-system-protocol.md`
 
 ---
 

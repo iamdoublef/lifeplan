@@ -2,6 +2,7 @@
 
 > 数据文件 · 采集日期：2026-03-08
 > 理论基础：Gottman (1997), Deci & Ryan (2000) SDT, Siegel & Bryson (2012), Aron (2002)
+> ⚠️ 本文聚焦**单人对孩子**的互动技巧。多照顾者（爸爸+妈妈+奶奶）在场时的协调策略，见 → `d10-family-system-protocol.md`
 
 ---
 

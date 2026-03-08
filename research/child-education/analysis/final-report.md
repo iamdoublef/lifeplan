@@ -4,6 +4,12 @@
 > 生成日期：2026-03-08
 > 数据来源：d1-hsc-science.md、d2-education-strategies.md、d3-scenario-playbook.md、d4-pitfalls-and-longterm.md
 > 本文件针对你儿子的具体画像定制
+>
+> ⚠️ **重要补充**：本手册聚焦**父亲个人**的认知升级和互动技巧。全家庭系统行动方案（含妈妈/奶奶/托管老师的角色分工、全家统一规则、弟弟影响应对）请见：
+> - `data/d10-family-system-protocol.md` — 全家统一行动协议
+> - `data/d11-mom-guide.md` — 妈妈版简化指南
+> - `data/d12-grandma-card.md` — 奶奶说明卡
+> - `analysis/week1-action-plan.md` — 4周渐进行动计划（全家版）
 
 ---
 
