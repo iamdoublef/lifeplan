@@ -1,3 +1,6 @@
 .playwright-mcp/
 .claude/
 nul
+__pycache__/
+*.pyc
+research/child-education/print*/
