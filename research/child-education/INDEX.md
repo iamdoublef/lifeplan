@@ -7,6 +7,18 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-08 第3轮专家审查：10项修复+阅读指南+旧文件归档
+commit: ff31546
+- ptr: `git:ff31546:research/child-education/README-reading-guide.md`
+- ptr: `git:ff31546:research/child-education/data/d10-family-system-protocol.md`
+- ptr: `git:ff31546:research/child-education/data/d11-mom-guide.md`
+- ptr: `git:ff31546:research/child-education/analysis/week1-action-plan.md`
+- 修复：D10时间表统一为7:10、章节编号修正、托管老师状态更新
+- 增强：D10增加英语移托管风险评估、D11增加弟弟场景D、week1奶奶日计划补充
+- 衔接：d2/d3/综合报告/最终报告/策略报告增加D10/D11/D12引用声明
+- 归档：d2-pitfall-checklist/d3-long-term-perspective → _inbox（已被d4覆盖）
+- 新建：README-reading-guide.md 爸爸分层阅读指南
+
 ### 2026-03-08 全家系统介入方案：D10协议+D11妈妈指南+D12奶奶卡+week1全家版重写
 commit: 3f90dc5
 - ptr: `git:3f90dc5:research/child-education/data/d10-family-system-protocol.md`
