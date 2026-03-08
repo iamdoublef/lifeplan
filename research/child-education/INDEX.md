@@ -8,8 +8,8 @@
 <!-- 阶段节点记录区（最新在上） -->
 
 ### 2026-03-08 week1行动计划简化：遵循"一次只改一件事"原则
-commit: 8736d85
-- ptr: `git:8736d85:research/child-education/analysis/week1-action-plan.md`
+commit: 3533728
+- ptr: `git:3533728:research/child-education/analysis/week1-action-plan.md`
 - 修正：原计划第1周同时推进4项（停喊+预告制+Special Time+流程表），违反核心原则
 - 简化版第1周仅聚焦：停止提高音量 + 每天5分钟无目的陪伴
 - 新增4周渐进节奏表 + 每周达标检查 + 升级/降级决策标准
