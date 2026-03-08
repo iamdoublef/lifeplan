@@ -7,6 +7,15 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-09 第5轮临床审计4项修复 + 可打印交付物生成工具入库（评分93→97）
+commit: 5ee0fed
+- ptr: `git:5ee0fed:research/child-education/data/d10-family-system-protocol.md` — B1:分离焦虑量化追踪指标（恢复时间/特异性/预期性3维度）、B2:奶奶纠错现场止损方案
+- ptr: `git:5ee0fed:research/child-education/data/d11-mom-guide.md` — B3:妈妈周末速查5条（节奏/课外班/预告/弟弟/崩溃）
+- ptr: `git:5ee0fed:research/child-education/analysis/week1-action-plan.md` — B4:4周检查点一页纸仪表板（核心指标对比+底线执行率+成功信号+决策矩阵）
+- ptr: `git:5ee0fed:research/child-education/_tools/generate_docx_split.py` — 6份分册Word生成器
+- ptr: `git:5ee0fed:research/child-education/_tools/generate_cards.py` — 6张场景卡片生成器
+- 交付物：6份按角色拆分的可打印手册 + 6张场景卡片（贴冰箱/书桌/床头/玄关）
+
 ### 2026-03-08 第4轮临床审计：14项修复（4合规WARN + 10临床建议，评分90→96）
 commit: 5d824d8
 - ptr: `git:5d824d8:research/child-education/analysis/week1-action-plan.md` — 微小成功信号清单(C10)、第5-12周维护期指引(C7)、复盘表完善
