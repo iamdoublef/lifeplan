@@ -7,6 +7,15 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-08 第4轮临床审计：14项修复（4合规WARN + 10临床建议，评分90→96）
+commit: 5d824d8
+- ptr: `git:5d824d8:research/child-education/analysis/week1-action-plan.md` — 微小成功信号清单(C10)、第5-12周维护期指引(C7)、复盘表完善
+- ptr: `git:5d824d8:research/child-education/data/d10-family-system-protocol.md` — 安全底线规则4(C1)、分离焦虑观察(C2)、夫妻共识确认(C9)、英语缩减建议(C5)
+- ptr: `git:5d824d8:research/child-education/data/d6-father-emotion-toolkit.md` — 修复仪式速查卡(C6)
+- ptr: `git:5d824d8:research/child-education/data/d3-scenario-playbook.md` — 场景七：高兴奋→崩溃(C8)
+- ptr: `git:5d824d8:research/child-education/data/d12-grandma-card.md` — 正面表述"给大脑留时间转弯"(C3)
+- ptr: `git:5d824d8:research/child-education/data/d11-mom-guide.md` — 妈妈周末专属时间(C4)
+
 ### 2026-03-08 第3轮专家审查：10项修复+阅读指南+旧文件归档
 commit: ff31546
 - ptr: `git:ff31546:research/child-education/README-reading-guide.md`
