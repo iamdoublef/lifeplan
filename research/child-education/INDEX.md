@@ -7,6 +7,14 @@
 
 <!-- 阶段节点记录区（最新在上） -->
 
+### 2026-03-09 第7轮自审修复：week1一致性3处修正
+commit: cf82933
+- ptr: `git:cf82933:research/child-education/analysis/week1-action-plan.md`
+- 修复1: 4周渐进表Special Time从第3周移至第1周（与Day6实际方案一致）
+- 修复2: Day6晚间英语阅读措辞从"已缩至10-15分钟"改为"按当前约定时长"（缩减仅为建议，未确定）
+- 修复3: Rule4安全底线增加d10升级支持条件交叉引用
+- 验证: 三层目标体系(d10↔week1)一致 / d10节号正确 / d11周末一致 / d12无冲突
+
 ### 2026-03-09 第7轮优化执行：周末方案重写+托管策略复制+三层目标融入+父亲路径量化
 commit: e9269e2
 - ptr: `git:e9269e2:research/child-education/analysis/week1-action-plan.md`
