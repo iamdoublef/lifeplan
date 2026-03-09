@@ -8,10 +8,10 @@
 <!-- 阶段节点记录区（最新在上） -->
 
 ### 2026-03-09 第7轮优化执行：周末方案重写+托管策略复制+三层目标融入+父亲路径量化
-commit: uncommitted
-- ptr: `file:research/child-education/analysis/week1-action-plan.md`
-- ptr: `file:research/child-education/data/d10-family-system-protocol.md`
-- ptr: `file:research/child-education/data/d11-mom-guide.md`
+commit: e9269e2
+- ptr: `git:e9269e2:research/child-education/analysis/week1-action-plan.md`
+- ptr: `git:e9269e2:research/child-education/data/d10-family-system-protocol.md`
+- ptr: `git:e9269e2:research/child-education/data/d11-mom-guide.md`
 - M1: 周末Day6/7全面重写——时间块节奏表+全家分工+不新增任务约束+周末催促/崩溃独立追踪
 - M2: d10新增"家庭版托管策略记录表"（5维度提炼模板）+week1 Day0-5引用
 - M3: d10父亲升级支持条件量化（2周内失控≥2次/长期D6无效/自评高压→建议预约咨询）
@@ -20,9 +20,9 @@ commit: uncommitted
 - S1+S2: Day4中期自查+Day7复盘表新增弟弟打断频率和睡眠粗查
 
 ### 2026-03-09 审计后优化准则确定：以第4-5轮执行框架为基准，吸收第6轮4项高杠杆增量
-commit: uncommitted
-- ptr: `file:research/child-education/analysis/audit-optimization-plan.md`
-- ptr: `file:research/child-education/analysis/audit-version-comparison.md`
+commit: e9269e2
+- ptr: `git:e9269e2:research/child-education/analysis/audit-optimization-plan.md`
+- ptr: `git:e9269e2:research/child-education/analysis/audit-version-comparison.md`
 - 结论：不推倒重做，采用“老版本做底盘，新版本做补丁”
 - 必须优化：周末强化、托管策略复制、父亲风险升级路径细化、分离焦虑轻量筛查
 - 建议优化：弟弟影响最小量化、7天简版睡眠记录、班主任沟通延后到第1-2周
