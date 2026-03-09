@@ -1,7 +1,8 @@
 # D5：何时寻求专业帮助 & Aron HSC 正式量表
 
 > 创建日期：2026-03-08
-> 适用对象：7岁中国男孩，小学一年级，外向型 HSC（情绪-认知驱动型）
+> 更新日期：2026-03-09
+> 适用对象：7岁中国男孩，小学一年级，存在敏感/慢热、启动困难与场景切换困难；是否属于 HSC 及是否叠加焦虑/执行功能问题，需继续鉴别
 > 数据来源：
 > - Aron, E. N. (2002). *The Highly Sensitive Child*. Broadway Books.
 > - Aron, E. N. & Aron, A. (1997). Sensory-Processing Sensitivity and Its Relation to Introversion and Emotionality. *Journal of Personality and Social Psychology*, 73(2), 345-368.
@@ -10,6 +11,10 @@
 > - Thomas, A. & Chess, S. (1977). *Temperament and Development*. Brunner/Mazel.
 > - 中华医学会儿科学分会发育行为学组 (2020). 注意缺陷多动障碍诊疗建议。
 > - 国家卫生健康委员会 (2021). 儿童青少年心理健康工作方案。
+
+> ⚠️ **2026-03-09 当前案例收敛判断**：基于现有信息，较稳妥的工作假设是 `敏感/慢热气质 + 场景切换过载 + 家庭环境刺激过多 + 可能叠加焦虑或执行功能薄弱`。
+> 问题已持续约3个月，且影响家庭与托管场景，并出现按耳朵、关掉输入、明显拒绝接收安排等表现。
+> 因此当前更适合放在 **黄线：建议开始预约非紧急专业评估，同时继续做14天家庭修订**，而不是继续只靠家庭硬扛。
 
 ---
 
