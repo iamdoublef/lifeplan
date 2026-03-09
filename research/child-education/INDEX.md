@@ -8,16 +8,16 @@
 <!-- 阶段节点记录区（最新在上） -->
 
 ### 2026-03-09 苏格拉底提问法精确化教育目标：三层目标体系（情绪安全→自主行动→健康兴趣）
-commit: uncommitted
-- ptr: `file:research/child-education/00_discussions/2026-03-09_goal-refinement.md`
-- ptr: `file:research/child-education/data/d13-goal-baseline-survey.md`
+commit: 9865eee
+- ptr: `git:9865eee:research/child-education/00_discussions/2026-03-09_goal-refinement.md`
+- ptr: `git:9865eee:research/child-education/data/d13-goal-baseline-survey.md`
 - 10问深挖：不是"回到"而是"首次建立"；情绪稳定优先于内驱力；催促是症状不是原因；亲子关系底子好
 - D13调研数据：崩溃基线（内收型1-2次/天周末）、注意力正常、亲子关系好但情境性冲突、5重压力叠加、多因根因
 
 ### 2026-03-09 第6轮临床专家审计（40年资深儿童心理学家，95/100）+ 审计对比分析
-commit: uncommitted
-- ptr: `file:research/child-education/analysis/audit-comparison-prompt.md`
-- ptr: `file:research/child-education/analysis/audit-version-comparison.md`
+commit: 9865eee
+- ptr: `git:9865eee:research/child-education/analysis/audit-comparison-prompt.md`
+- ptr: `git:9865eee:research/child-education/analysis/audit-version-comparison.md`
 - 3 CRITICAL（分离焦虑鉴别/父亲强制干预路径/托管策略复制）+ 3 ERROR（周末计划失配/ADHD-PI深化/弟弟影响）+ 5 WARNING + 5 NOTE
 - 对比结论：以老版本为基准框架，纳入新版本7个必须项+3个延后项。2分差异是标准升级非质量下降
 - 第7轮重点：融合方案可执行性验证 + 周末计划重写 + 4周后过渡设计
